@@ -33,15 +33,11 @@ the full edition. Its status-bar item reads **Jutsu MCP Lite**.
 To move to the full edition, install it from Fab. It serves the same endpoint, port and tool names, so the agent's
 configuration stays as it is. With both installed the Editor loads the full edition; Lite can then be removed.
 
-## Agent skill
+## Agent guide
 
-From version 8.0.0 the plugin teaches the agent itself: its `read_guide` tool serves the asset-text formats
+The plugin teaches the agent itself: its `read_guide` tool serves the asset-text formats
 and the working ways around common mistakes, a page at a time, for the installed version and engine.
 Nothing needs installing beside the plugin.
-
-For an older plugin version, [`using-jutsu-unreal-mcp`](using-jutsu-unreal-mcp/SKILL.md) holds the same
-knowledge as an agent skill: copy the folder into your agent's skills directory (for Claude Code,
-`~/.claude/skills/`).
 
 ## Support
 
